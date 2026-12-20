@@ -79,7 +79,7 @@ nav a.book{background:var(--accent);color:#fff;opacity:1}
       <a href="#research">Research</a>
       <a href="#talks">Talks</a>
       <a href="#teaching">Teaching</a>
-      <a class="book" href="#appointments">Book</a>
+      <a class="book" href="#appointments">Clinics</a>
     </nav>
   </div>
 </header>
@@ -284,6 +284,13 @@ nav a.book{background:var(--accent);color:#fff;opacity:1}
 <style>
 .appt{background:var(--deep);color:var(--onDeep)}
 .appt .lede{color:#c3d2e8}
+.gov{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px;margin-top:24px;padding:26px;border-radius:14px;background:#fff;color:#14213a}
+.gov h3{font-family:Inter,system-ui,sans-serif;font-size:14.5px;font-weight:600;color:#d9482b;margin:0 0 6px}
+.gov b{display:block;font-family:Literata,Georgia,serif;font-size:clamp(21px,2.6vw,26px);line-height:1.25;margin-bottom:14px;max-width:30ch}
+.gov dl{display:flex;flex-wrap:wrap;gap:14px 36px;margin:0 0 10px}.gov dt{font-size:14px;color:#4b5a73}.gov dd{margin:0;font-weight:600;font-size:17px}
+.gov .small{font-size:14.5px;color:#4b5a73}
+.gov .map{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;background:#12305c;color:#fff;font-weight:600;text-decoration:none}
+.appt h3.sub{font-size:clamp(22px,3vw,28px);margin:44px 0 8px}
 .bk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
 .hosp{padding:24px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.22)}
 .hosp b{display:block;font-family:Literata,Georgia,serif;font-size:22px;margin-bottom:4px}.hosp span{color:#c3d2e8;font-size:15px}
@@ -300,7 +307,20 @@ nav a.book{background:var(--accent);color:#fff;opacity:1}
 </style>
 <section id="appointments" class="appt">
   <div class="wrap">
-    <h2>Book an appointment</h2>
+    <h2>Clinics and appointments</h2>
+    <div class="gov">
+      <div class="gtxt">
+        <h3>Hospital surgical clinic</h3>
+        <b>Sirimavo Bandaranaike Specialised Children's Hospital, Peradeniya</b>
+        <dl>
+          <div><dt>Day and time</dt><dd>Every Thursday, 8.00 am to 2.00 pm</dd></div>
+          <div><dt>Location</dt><dd>Surgical Clinic, ground floor</dd></div>
+        </dl>
+        <span class="small">No clinic on public holidays.</span>
+      </div>
+      <a class="map" href="https://www.google.com/maps/search/?api=1&query=Sirimavo+Bandaranaike+Specialised+Children%27s+Hospital+Peradeniya" target="_blank" rel="noopener">Open in Google Maps</a>
+    </div>
+    <h3 class="sub">Private consultations</h3>
     <p class="lede">Private consultations are available at two hospitals in Kandy. Choose your hospital and book online through Doc990 or eChannelling to see current session times.</p>
     <div class="bk">
       <div class="hosp"><b>Asiri Hospital, Kandy</b><span>Private paediatric surgical clinic</span>
