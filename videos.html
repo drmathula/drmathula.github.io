@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Videos for parents and healthcare workers | Dr Mathula Hettiarachchi, Paediatric Surgeon, Kandy</title>
+<meta name="claude:search" content="A video library page on a paediatric surgeon's website, with one tab of short videos for parents and another of teaching videos for doctors, nurses and students. Visitors switch tabs, filter by topic and tap a video card to play it in place. Deep blue header, white page and a grid of video cards, like a hospital's patient education video library.">
+<meta name="description" content="Videos from paediatric surgeon Dr Mathula Hettiarachchi, Kandy: guides for parents on children's surgery and home care, and teaching videos for doctors, nurses and medical students.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,650&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0d1626);--ink:light-dark(#14213a,#e8eef7);--muted:light-dark(#4b5a73,#a9b6ca);
+--deep:light-dark(#12305c,#0a1e3d);--onDeep:#f2f6fc;--soft:light-dark(#edf3fa,#13223a);
+--line:light-dark(#d6e0ec,#26385a);--accent:light-dark(#d9482b,#ff7a5c);--card:light-dark(#ffffff,#172843);
+--warn:light-dark(#fff1ec,#3a1d17);--warnline:light-dark(#f3b9a8,#7a3a2c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Literata,Georgia,serif;font-weight:650;line-height:1.1;margin:0 0 .5em}
+a{color:inherit}p{margin:0 0 .9em;max-width:70ch}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--deep);color:var(--onDeep)}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:60px}
+.brand{font-family:Literata,Georgia,serif;font-weight:650;font-size:18px;text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:4px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
+nav a{flex:none;padding:10px 12px;text-decoration:none;font-size:15px;opacity:.85;border-radius:8px}
+nav a:hover{opacity:1;background:rgba(255,255,255,.1)}
+nav a.on{opacity:1;background:rgba(255,255,255,.14)}
+nav a.book{background:var(--accent);color:#fff;opacity:1}
+@media(max-width:760px){header .wrap{flex-wrap:wrap;gap:0;padding-top:8px}nav{margin-left:-12px;width:calc(100% + 24px)}}
+</style>
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html">Dr Mathula Hettiarachchi</a>
+    <nav aria-label="Site">
+      <a href="index.html">Home</a>
+      <a href="parents.html">For parents</a>
+      <a class="on" href="videos.html">Videos</a>
+      <a href="index.html#teaching">Teaching</a>
+      <a href="index.html#research">Research</a>
+      <a class="book" href="index.html#appointments">Clinics</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.top{background:var(--deep);color:var(--onDeep);padding:44px 0 0}
+.top h1{font-size:clamp(34px,5.4vw,52px)}
+.top p{color:#c9d7ea;font-size:18px}
+.tabs{display:flex;gap:6px;margin-top:26px}
+.tabs button{min-height:50px;padding:0 22px;border:0;border-radius:12px 12px 0 0;background:rgba(255,255,255,.1);color:#fff;font:600 16px Inter,system-ui,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--bg);color:var(--ink)}
+</style>
+<section class="top">
+  <div class="wrap">
+    <h1>Videos</h1>
+    <p>Short videos for families, and teaching videos for doctors, nurses and students.</p>
+    <div class="tabs" role="tablist" aria-label="Video audience">
+      <button type="button" role="tab" id="tab-parents" aria-controls="panel" aria-selected="true" data-a="parents">For parents</button>
+      <button type="button" role="tab" id="tab-hcw" aria-controls="panel" aria-selected="false" data-a="hcw">For healthcare workers</button>
+    </div>
+  </div>
+</section>
+
+<style>
+main{padding:28px 0 70px}
+.note{padding:14px 18px;border-radius:12px;background:var(--soft);border:1px solid var(--line);margin-bottom:22px;font-size:15.5px}
+.note.warn{background:var(--warn);border-color:var(--warnline)}
+.note p{margin:0}
+.topics{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-bottom:22px}
+.topics button{flex:none;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 15px Inter,system-ui,sans-serif;cursor:pointer}
+.topics button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+.vid{border:1px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden}
+.frame{position:relative;aspect-ratio:16/9;background:#0b1a33}
+.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.play{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;cursor:pointer;background:#0b1a33 center/cover no-repeat;color:#fff;display:flex;align-items:center;justify-content:center}
+.play span{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;background:var(--accent);font:600 15px Inter,system-ui,sans-serif}
+.play.gated span{background:#2a3d5c}
+.vid .txt{padding:16px 18px 18px}
+.vid h2{font-size:19px;line-height:1.3;margin:0 0 6px}
+.vid .tag{font-size:13.5px;color:var(--accent);font-weight:600}
+.vid p{color:var(--muted);font-size:15px;margin:6px 0 0}
+.empty{padding:48px 24px;text-align:center;border:1px dashed var(--line);border-radius:14px;color:var(--muted)}
+.empty b{display:block;font-family:Literata,Georgia,serif;font-size:22px;color:var(--ink);margin-bottom:6px}
+.disc{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:14.5px;color:var(--muted)}
+</style>
+<main id="panel" role="tabpanel" aria-labelledby="tab-parents">
+  <div class="wrap">
+    <div class="note" id="intro"></div>
+    <div class="topics" id="topics" role="group" aria-label="Filter by topic"></div>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden><b>Videos coming soon</b>New videos are being prepared and will appear here.</div>
+    <div class="disc">
+      <p>These videos give general information and are not a substitute for advice from your own doctor or nurse. In an emergency, call the Suwa Seriya ambulance on 1990 or go to the nearest hospital emergency unit.</p>
+    </div>
+  </div>
+</main>
+
+<style>
+footer{padding:32px 0;background:var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+footer a{font-weight:600}
+.wafab{position:fixed;right:16px;bottom:16px;z-index:6;display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;background:#1f9d55;color:#fff;font-weight:600;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+</style>
+<footer>
+  <div class="wrap">
+    <span>Dr Mathula Hettiarachchi, Consultant Paediatric Surgeon, Kandy</span>
+    <a href="index.html#appointments">Clinics and appointments</a>
+  </div>
+</footer>
+<a class="wafab" href="https://wa.me/94775571707?text=Hello%20Dr%20Mathula%2C%20I%20would%20like%20to%20make%20an%20enquiry%20about%20an%20appointment." target="_blank" rel="noopener" aria-label="Message Dr Mathula on WhatsApp"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>WhatsApp</a>
+
+<script>
+{
+  // ===== EDIT HERE: add a video by copying one line =====
+  // a: "parents" or "hcw"   id: the YouTube video ID (the part after watch?v=)
+  // gated: true for operative or clinical images (shows a warning before playing)
+  const videos = [
+    {a:"parents", id:"zSlXP5g4qCw", t:"baby.lk|දරුවාගේ වමනය සම්බන්ධ රෝග ගැන ඔබ දැනුවත්ද|apemiss|Vomiting|Dr.Mathula Hettiarachchi|", topic:"Tummy and bowel", d:"Vomiting in babies and children: when it may be a surgical problem. In Sinhala."},
+    {a:"hcw", id:"FNu0kMHx2jw", t:"Safe laparoscopic nephrectomy of an 8-month-old child by Dr Mathula Hettiarachchi in Sri Lanka", topic:"Urology", gated:true},
+    {a:"hcw", id:"rOBxL6oIbA4", t:"Correction of the congenital chordee penis: Dr Mathula Hettiarachchi.", topic:"Urology", gated:true},
+    {a:"hcw", id:"5hlGY57yAj4", t:"Supra-Umbilical hernia treatment in Kandy, Sri Lanka. Child health. Dr.Mathula Hettiarachchi", topic:"Hernia", gated:true},
+    {a:"hcw", id:"hFVEPaDnBM4", t:"Umbilical hernia repair by Dr. Mathula Hettiarachchi, paediatric surgeon.", topic:"Hernia", gated:true},
+    {a:"hcw", id:"wj1MKK53ASU", t:"Dr. Mathula Hettiarachchi performs Gastrostomy Tubes (Mic-Key Button) in Kandy, Sri Lanka.", topic:"Gastrostomy", gated:true},
+    {a:"hcw", id:"KJBNiqiY06A", t:"Pilomatrixioma excision by Dr. Mathula Hettiarachchi Paediatric surgeon.", topic:"Skin and soft tissue", gated:true},
+  ];
+
+  const intros = {
+    parents: '<p>Short videos to help families understand their child\'s condition and the care they may give at home. Always follow the plan your own team has given you.</p>',
+    hcw: '<p><b>For doctors, nurses and medical students.</b> These videos contain operative footage and show a warning before playing.</p>'
+  };
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const okId = s => /^[A-Za-z0-9_-]{11}$/.test(s);
+  let aud = 'parents', topic = 'All';
+  const $ = id => document.getElementById(id);
+  const tabs = [...document.querySelectorAll('.tabs button')];
+
+  const draw = () => {
+    const list = videos.filter(v => v.a === aud && okId(v.id));
+    const topics = ['All', ...new Set(list.map(v => v.topic).filter(Boolean))];
+    if (!topics.includes(topic)) topic = 'All';
+    $('intro').innerHTML = intros[aud];
+    $('intro').className = aud === 'hcw' ? 'note warn' : 'note';
+    $('topics').hidden = topics.length < 3;
+    $('topics').innerHTML = topics.map(t => `<button type="button" aria-pressed="${t === topic}" data-t="${esc(t)}">${esc(t)}</button>`).join('');
+    const shown = list.filter(v => topic === 'All' || v.topic === topic);
+    $('grid').innerHTML = shown.map(v => `
+      <article class="vid">
+        <div class="frame">
+          <button type="button" class="play${v.gated ? ' gated' : ''}" data-id="${esc(v.id)}" data-t="${esc(v.t)}" style="background-image:url('https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg')" aria-label="Play ${esc(v.t)}">
+            <span>${v.gated ? 'Contains surgical images. Tap to play' : '&#9654; Play video'}</span>
+          </button>
+        </div>
+        <div class="txt">${v.topic ? `<div class="tag">${esc(v.topic)}</div>` : ''}<h2>${esc(v.t)}</h2>${v.d ? `<p>${esc(v.d)}</p>` : ''}</div>
+      </article>`).join('');
+    if (shown.some(v => v.gated)) for (const b of $('grid').querySelectorAll('.play.gated')) b.style.backgroundImage = 'none';
+    $('empty').hidden = shown.length > 0;
+    $('panel').setAttribute('aria-labelledby', 'tab-' + aud);
+  };
+
+  for (const b of tabs) b.addEventListener('click', () => {
+    aud = b.dataset.a; topic = 'All';
+    tabs.forEach(x => x.setAttribute('aria-selected', x === b ? 'true' : 'false'));
+    history.replaceState(null, '', aud === 'hcw' ? '#healthcare' : '#parents');
+    draw();
+  });
+  $('topics').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    topic = b.dataset.t; draw();
+  });
+  $('grid').addEventListener('click', e => {
+    const b = e.target.closest('.play'); if (!b) return;
+    const f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.id + '?autoplay=1&rel=0';
+    f.title = b.dataset.t;
+    f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    b.replaceWith(f);
+  });
+  if (location.hash === '#healthcare') { aud = 'hcw'; tabs.forEach(x => x.setAttribute('aria-selected', x.dataset.a === 'hcw' ? 'true' : 'false')); }
+  draw();
+}
+</script>
+</body>
+</html>
